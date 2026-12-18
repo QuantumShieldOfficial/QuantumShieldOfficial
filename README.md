@@ -1,4 +1,4 @@
-<p align="center"><a href="https://quantumsshield.com/"><img src="https://raw.githubusercontent.com/QuantumShieldOfficial/quantum-shield/main/banner.png" alt="Quantum Shield — Check the risk. See the evidence." width="100%"></a></p>
+<p align="center"><a href="https://quantumsshield.com/"><img src="https://raw.githubusercontent.com/QuantumShieldOfficial/quantum-shield/main/privacy-wallet-banner.png" alt="Quantum Shield Privacy Wallet — Monero, Zcash, Base and post-quantum research" width="100%"></a></p>
 
 <p align="center"><strong>Quantum Shield Privacy Wallet · Your wallet. Your control.</strong></p>
 
@@ -26,6 +26,8 @@ Monero and Zcash are at the centre of our wallet development, with secondary Bas
 [Public wallet documentation](https://github.com/QuantumShieldOfficial/quantum-shield/blob/main/PRIVACY-WALLET.md) · [Wallet overview](https://quantumsshield.com/wallet/) · [Ambassador programme](https://quantumsshield.com/ambassadors/)
 
 ---
+
+[Privacy policy](https://quantumsshield.com/wallet/preview/privacy.html) · Support: **admin@quantumsshield.com**
 
 ### About Quantum Shield
 
